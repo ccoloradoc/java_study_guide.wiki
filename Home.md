@@ -1,1 +1,17 @@
-Welcome to the java_study_guide wiki!
+# Oracle Certified Associate/ Oracle Certified Programmer
+Welcome to my summary of the main concepts to understand in order to approve OCA Java 8 Programmer certification at Oracle.
+
+## How does this guide works?
+You have to go thru the wiki pages in order and review all the concepts.
+
+### OCA
+1. [Core concepts](https://github.com/ccoloradoc/java_study_guide/wiki/1.0_Core)
+2. [Operators](https://github.com/ccoloradoc/java_study_guide/wiki/1.1_Operators)
+3. [Statements](https://github.com/ccoloradoc/java_study_guide/wiki/1.2_Statements)
+4. [API - String](https://github.com/ccoloradoc/java_study_guide/wiki/1.3_API_String)
+5. [API - Array](https://github.com/ccoloradoc/java_study_guide/wiki/1.4_API_Array)
+6. [API - ArrayList](https://github.com/ccoloradoc/java_study_guide/wiki/1.5_API_ArrayList)
+7. [API - Dates and Time](https://github.com/ccoloradoc/java_study_guide/wiki/1.6_API_Date_and_Time)
+8. Inheritance TBD
+9. Polymorphism TBD
+10. Exceptions TBD
