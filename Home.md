@@ -9,9 +9,9 @@ You have to go thru the wiki pages in order and review all the concepts.
 2. [Operators](https://github.com/ccoloradoc/java_study_guide/wiki/1.1_Operators)
 3. [Statements](https://github.com/ccoloradoc/java_study_guide/wiki/1.2_Statements)
 4. [API - String](https://github.com/ccoloradoc/java_study_guide/wiki/1.3_API_String)
-5. [API - Array](https://github.com/ccoloradoc/java_study_guide/wiki/1.4_API_Array)
-6. [API - ArrayList](https://github.com/ccoloradoc/java_study_guide/wiki/1.5_API_ArrayList)
-7. [API - Dates and Time](https://github.com/ccoloradoc/java_study_guide/wiki/1.6_API_Date_and_Time)
-8. Inheritance TBD
-9. Polymorphism TBD
-10. Exceptions TBD
+5. [API - Array](https://github.com/ccoloradoc/java_study_guide/wiki/1.3_API_Array)
+6. [API - ArrayList](https://github.com/ccoloradoc/java_study_guide/wiki/1.3_API_ArrayList)
+7. [API - Dates and Time](https://github.com/ccoloradoc/java_study_guide/wiki/1.4_API_Date_and_Time)
+8. [Methods and Encapsulation](https://github.com/ccoloradoc/java_study_guide/wiki/1.5_Mehods_and_encapsulation)
+9. [Inheritance and Interfaces](https://github.com/ccoloradoc/java_study_guide/wiki/1.6_Class_design)
+10. [Exceptions](https://github.com/ccoloradoc/java_study_guide/wiki/1.7_Exception_handling)
