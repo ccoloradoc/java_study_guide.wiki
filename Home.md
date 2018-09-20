@@ -15,3 +15,9 @@ You have to go thru the wiki pages in order and review all the concepts.
 8. [Methods and Encapsulation](https://github.com/ccoloradoc/java_study_guide/wiki/1.5_Mehods_and_encapsulation)
 9. [Inheritance and Interfaces](https://github.com/ccoloradoc/java_study_guide/wiki/1.6_Class_design)
 10. [Exceptions](https://github.com/ccoloradoc/java_study_guide/wiki/1.7_Exception_handling)
+### OCP
+1. [OCP](https://github.com/ccoloradoc/java_study_guide/wiki/2.0_OCP)
+2. [Nested Classes](https://github.com/ccoloradoc/java_study_guide/wiki/2.1_Nested_classes)
+3. [Designing Interfaces](https://github.com/ccoloradoc/java_study_guide/wiki/2.2_Designing_interfaces)
+3. [Generics](https://github.com/ccoloradoc/java_study_guide/wiki/2.3_Generics)
+3. [Collections](https://github.com/ccoloradoc/java_study_guide/wiki/2.4_Collections)
