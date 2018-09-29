@@ -22,3 +22,5 @@ You have to go thru the wiki pages in order and review all the concepts.
 3. [Generics](https://github.com/ccoloradoc/java_study_guide/wiki/2.3_Generics)
 3. [Collections](https://github.com/ccoloradoc/java_study_guide/wiki/2.4_Collections)
 4. [Functional Programming](https://github.com/ccoloradoc/java_study_guide/wiki/2.5_Functional_programming)
+5. [Dates and timezones](https://github.com/ccoloradoc/java_study_guide/wiki/2.6_Dates_and_zones)
+6. [Internazionalization](https://github.com/ccoloradoc/java_study_guide/wiki/2.7_Internationalization_and_localization)
