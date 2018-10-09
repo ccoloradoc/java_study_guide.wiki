@@ -25,4 +25,4 @@ You have to go thru the wiki pages in order and review all the concepts.
 5. [Dates and timezones](https://github.com/ccoloradoc/java_study_guide/wiki/2.6_Dates_and_zones)
 6. [Internazionalization](https://github.com/ccoloradoc/java_study_guide/wiki/2.7_Internationalization_and_localization)
 7. [Exceptions](https://github.com/ccoloradoc/java_study_guide/wiki/2.8_Exceptions)
-8. [Internazionalization](https://github.com/ccoloradoc/java_study_guide/wiki/2.9_Concurrency)
+8. [Concurrency](https://github.com/ccoloradoc/java_study_guide/wiki/2.9_Concurrency)
