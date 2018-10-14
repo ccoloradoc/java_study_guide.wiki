@@ -1,1 +1,1 @@
-[Go back] (https://github.com/ccoloradoc/java_study_guide/wiki)
+[Go back](https://github.com/ccoloradoc/java_study_guide/wiki)
