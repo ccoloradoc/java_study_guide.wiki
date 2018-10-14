@@ -26,4 +26,5 @@ You have to go thru the wiki pages in order and review all the concepts.
 6. [Internazionalization](https://github.com/ccoloradoc/java_study_guide/wiki/2.7_Internationalization_and_localization)
 7. [Exceptions](https://github.com/ccoloradoc/java_study_guide/wiki/2.8_Exceptions)
 8. [Concurrency](https://github.com/ccoloradoc/java_study_guide/wiki/2.9_Concurrency)
-9. [IO/NIO](https://github.com/ccoloradoc/java_study_guide/wiki/3.0_IO_NIO)
+9. [IO](https://github.com/ccoloradoc/java_study_guide/wiki/3.0_IO)
+10. [NIO](https://github.com/ccoloradoc/java_study_guide/wiki/3.1_NIO)
