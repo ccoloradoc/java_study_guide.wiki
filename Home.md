@@ -28,3 +28,4 @@ You have to go thru the wiki pages in order and review all the concepts.
 8. [Concurrency](https://github.com/ccoloradoc/java_study_guide/wiki/2.9_Concurrency)
 9. [IO](https://github.com/ccoloradoc/java_study_guide/wiki/3.0_IO)
 10. [NIO](https://github.com/ccoloradoc/java_study_guide/wiki/3.1_NIO)
+11. [JDBC](https://github.com/ccoloradoc/java_study_guide/wiki/3.2_JDBC)
